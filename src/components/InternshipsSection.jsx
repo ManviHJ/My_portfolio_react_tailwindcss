@@ -7,10 +7,10 @@ const internships = [
         company: "Coco Grid Private Limited",
         companyUrl: "https://www.cocogrid.com/",
         description:
-            "Currently supporting design engineering projects at Coco Grid, focusing on design systems, frontend development, and AI-assisted workflows.",
+            "Worked on design engineering at Coco Grid, translating Figma designs and design tokens into code-based design systems using TypeScript, MCP, and Storybook, while developing a foundational npm package and AI-assisted workflows to bridge the gap between design and code.",
         logo: "coco grid logo.jpg",
-        offerLetterUrl:
-            "https://drive.google.com/file/d/1ObCYteQDfd-K37aHDIV81CHxow0lMme3/view?usp=sharing",
+        certificateUrl:
+            "https://drive.google.com/file/d/1_2SjTWmRg2nz7-sCCILYrAaumVlhDEMl/view?usp=drive_link",
     },
     {
         role: "Fullstack/MERN Stack Development Internship",
