@@ -88,9 +88,9 @@ export const SkillsSection = () => {
                         />
                         </div>
 
-                        <div className="text-right mt-1">
+                        {/* <div className="text-right mt-1">
                             <span className="text-sm text-muted-foreground">{skill.level}%</span>
-                        </div>
+                        </div> */}
                     </div>
                 ))}
             </div>
