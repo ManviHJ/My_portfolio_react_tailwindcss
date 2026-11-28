@@ -5,8 +5,8 @@ import { cn } from "@/lib/utils";
 const skills = [
     //languages
     {name: "C" , level: 70, category: "programming language"},
-    // {name: "Python" ,level: 70, category: "programming language"},
     {name: "JavaScript" , level: 70, category: "programming language"},
+    {name: "Python" ,level: 70, category: "programming language"},
 
     //frontend
     {name: "HTML",level: 90, category: "frontend"},
